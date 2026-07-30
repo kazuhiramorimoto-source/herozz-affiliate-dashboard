@@ -168,7 +168,7 @@
       <div class="brandtxt">
         <span class="tag">紹介施策 / アフィリエイト</span>
         <h1>アフィ別実績ダッシュボード</h1>
-        <div class="live"><span class="dot"></span>公開版（匿名化）・2026-07-27 時点のスナップショット</div>
+        <div class="live"><span class="dot"></span>公開版（匿名化）・2026-07-30 時点・最新（前回集計比 変化なし）</div>
       </div>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
@@ -445,7 +445,7 @@ document.getElementById("themeBtn").addEventListener("click",()=>{
 function buildReport(){
   const L=[];
   const star=DATA.slice().sort((a,b)=>b.contract-a.contract||b.book-a.book)[0];
-  L.push("【HERO'ZZ アフィ別実績（2026-07-27 全期間）】");
+  L.push("【HERO'ZZ アフィ別実績（2026-07-30 時点・全期間）】");
   L.push(`■ 施策参加者 ${DATA.length}名（生徒${DATA.filter(d=>d.type==="生徒").length}/講師${DATA.filter(d=>d.type==="講師").length}/マネージャー${DATA.filter(d=>d.type==="マネージャー").length}）`);
   L.push(`■ 成果：予約 ${T.book}（登録→予約 ${fmtP(pct(T.book,T.reg))}） → 着座 ${T.seat} → 契約 ${T.contract}（着座→契約 ${fmtP(pct(T.contract,T.seat))}）`);
   ["生徒","講師","マネージャー"].forEach(t=>{
