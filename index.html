@@ -168,7 +168,7 @@
       <div class="brandtxt">
         <span class="tag">紹介施策 / アフィリエイト</span>
         <h1>アフィ別実績ダッシュボード</h1>
-        <div class="live"><span class="dot"></span>公開版（匿名化）・2026-08-06 時点・最新</div>
+        <div class="live"><span class="dot"></span>公開版（匿名化）・2026-08-10 時点・最新</div>
       </div>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
@@ -261,7 +261,7 @@
 
 <script>
 const DATA = [
-  {aff:"j02",type:"生徒",reg:21,book:2,seat:2,contract:1},
+  {aff:"j02",type:"生徒",reg:41,book:3,seat:3,contract:1},
   {aff:"j02-2",type:"生徒",reg:3,book:0,seat:0,contract:0},
   {aff:"j03",type:"生徒",reg:2,book:0,seat:0,contract:0},
   {aff:"j04",type:"生徒",reg:4,book:1,seat:1,contract:0},
@@ -273,22 +273,22 @@ const DATA = [
   {aff:"j09",type:"生徒",reg:3,book:0,seat:0,contract:0},
   {aff:"j10",type:"生徒",reg:1,book:0,seat:0,contract:0},
   {aff:"j11",type:"生徒",reg:1,book:0,seat:0,contract:0},
-  {aff:"j12",type:"生徒",reg:1,book:0,seat:0,contract:0},
+  {aff:"j12",type:"生徒",reg:2,book:0,seat:0,contract:0},
   {aff:"j22",type:"生徒",reg:3,book:0,seat:0,contract:0},
   {aff:"j25",type:"生徒",reg:1,book:0,seat:0,contract:0},
-  {aff:"j26",type:"生徒",reg:5,book:0,seat:0,contract:0},
+  {aff:"j26",type:"生徒",reg:6,book:0,seat:0,contract:0},
   {aff:"j27",type:"生徒",reg:1,book:0,seat:0,contract:0},
   {aff:"j28",type:"生徒",reg:2,book:0,seat:0,contract:0},
   {aff:"k01",type:"講師",reg:4,book:0,seat:0,contract:0},
   {aff:"k04",type:"講師",reg:3,book:0,seat:0,contract:0},
   {aff:"k05",type:"講師",reg:1,book:0,seat:0,contract:0},
   {aff:"k09",type:"講師",reg:1,book:0,seat:0,contract:0},
-  {aff:"m02",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
+  {aff:"m02",type:"マネージャー",reg:2,book:0,seat:0,contract:0},
   {aff:"m03",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
   {aff:"m04",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
   {aff:"m07",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
   {aff:"m11",type:"マネージャー",reg:2,book:0,seat:0,contract:0},
-  {aff:"m12",type:"マネージャー",reg:5,book:0,seat:0,contract:0},
+  {aff:"m12",type:"マネージャー",reg:4,book:0,seat:0,contract:0},
   {aff:"m16",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
   {aff:"m17",type:"マネージャー",reg:3,book:0,seat:0,contract:0},
   {aff:"m20",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
@@ -298,7 +298,7 @@ const DATA = [
   {aff:"m31",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
   {aff:"m35",type:"マネージャー",reg:6,book:1,seat:1,contract:1},
   {aff:"m37",type:"マネージャー",reg:20,book:2,seat:2,contract:2},
-  {aff:"m39",type:"マネージャー",reg:4,book:0,seat:0,contract:0},
+  {aff:"m39",type:"マネージャー",reg:5,book:1,seat:1,contract:0},
   {aff:"m40",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
   {aff:"m42",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
   {aff:"m43",type:"マネージャー",reg:1,book:0,seat:0,contract:0},
@@ -447,7 +447,7 @@ document.getElementById("themeBtn").addEventListener("click",()=>{
 function buildReport(){
   const L=[];
   const star=DATA.slice().sort((a,b)=>b.contract-a.contract||b.book-a.book)[0];
-  L.push("【HERO'ZZ アフィ別実績（2026-08-06 時点・全期間）】");
+  L.push("【HERO'ZZ アフィ別実績（2026-08-10 時点・全期間）】");
   L.push(`■ 施策参加者 ${DATA.length}名（生徒${DATA.filter(d=>d.type==="生徒").length}/講師${DATA.filter(d=>d.type==="講師").length}/マネージャー${DATA.filter(d=>d.type==="マネージャー").length}）`);
   L.push(`■ 成果：予約 ${T.book}（登録→予約 ${fmtP(pct(T.book,T.reg))}） → 着座 ${T.seat} → 契約 ${T.contract}（着座→契約 ${fmtP(pct(T.contract,T.seat))}）`);
   ["生徒","講師","マネージャー"].forEach(t=>{
